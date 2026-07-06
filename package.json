@@ -1,0 +1,19 @@
+{
+  "name": "wwatch-cli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Poll a json-rpc endpoint for one address balance and log deltas",
+  "type": "module",
+  "bin": {
+    "wwatch": "./src/cli.ts"
+  },
+  "author": "Caleb Ellis",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/",
+    "start": "node --experimental-strip-types src/cli.ts"
+  }
+}
